@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con PixelQuest: formulario de contacto, correo, teléfono y ubicación de la tienda.">
+  <title>PixelQuest | Contacto</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#x1F3AE;</text></svg>">
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== HEADER / NAVEGACIÓN ===== -->
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="nav-brand" href="index.html">🎮 Pixel<span>Quest</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+      <nav id="menu-principal" class="navbar" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main id="contenido">
+
+    <section class="seccion" aria-labelledby="titulo-contacto">
+      <div class="contenedor">
+        <div class="pagina-titulo">
+          <h1 id="titulo-contacto">Contacto</h1>
+          <p>
+            ¿Tienes dudas, sugerencias o quieres cotizar un producto? Escríbenos y te
+            responderemos a la brevedad. El formulario valida tus datos en el
+            navegador antes de enviarse.
+          </p>
+        </div>
+
+        <div class="contacto-grid">
+          <!-- ===== FORMULARIO CON VALIDACIÓN ===== -->
+          <form id="formulario-contacto" class="formulario" novalidate>
+            <div class="alerta-exito" id="alerta-exito" role="status">
+              ✓ ¡Gracias por escribirnos! Tu mensaje se envió correctamente. Pronto te contactaremos.
+            </div>
+
+            <div class="campo">
+              <label class="etiqueta" for="nombre">Nombre completo <span aria-hidden="true">*</span></label>
+              <input class="control" type="text" id="nombre" name="nombre"
+                     placeholder="Ej. Ana García" required minlength="3" autocomplete="name">
+              <p class="mensaje-error" id="error-nombre"></p>
+            </div>
+
+            <div class="campo">
+              <label class="etiqueta" for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input class="control" type="email" id="email" name="email"
+                     placeholder="tucorreo@ejemplo.com" required autocomplete="email">
+              <p class="mensaje-error" id="error-email"></p>
+            </div>
+
+            <div class="campo">
+              <label class="etiqueta" for="asunto">Asunto <span aria-hidden="true">*</span></label>
+              <select class="control" id="asunto" name="asunto" required>
+                <option value="" selected>Selecciona un asunto</option>
+                <option value="pedidos">Información de pedidos</option>
+                <option value="garantias">Garantías y devoluciones</option>
+                <option value="soporte">Soporte técnico</option>
+                <option value="sugerencias">Sugerencias</option>
+                <option value="otros">Otro</option>
+              </select>
+              <p class="mensaje-error" id="error-asunto"></p>
+            </div>
+
+            <div class="campo">
+              <label class="etiqueta" for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+              <textarea class="control" id="mensaje" name="mensaje"
+                        placeholder="Escribe tu mensaje (mínimo 10 caracteres)…"
+                        required minlength="10"></textarea>
+              <p class="mensaje-error" id="error-mensaje"></p>
+            </div>
+
+            <div class="campo campo-checkbox">
+              <input type="checkbox" id="privacidad" name="privacidad">
+              <label for="privacidad">
+                Acepto la política de privacidad y el tratamiento de mis datos personales.
+              </label>
+            </div>
+
+            <button class="btn btn-primario" type="submit">Enviar mensaje</button>
+          </form>
+
+          <!-- ===== DATOS DE CONTACTO ===== -->
+          <aside class="info-contacto" aria-label="Datos de contacto">
+            <h2>Información de contacto</h2>
+
+            <div class="info-item">
+              <span class="info-icono" aria-hidden="true">📍</span>
+              <div>
+                <h3>Dirección</h3>
+                <address>Av. Gamer 123, Col. Centro, Ciudad de México</address>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icono" aria-hidden="true">📧</span>
+              <div>
+                <h3>Correo</h3>
+                <p><a href="mailto:contacto@pixelquest.com">contacto@pixelquest.com</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icono" aria-hidden="true">📞</span>
+              <div>
+                <h3>Teléfono</h3>
+                <p><a href="tel:+525500000000">+52 55 0000 0000</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icono" aria-hidden="true">🕘</span>
+              <div>
+                <h3>Horario</h3>
+                <p>Lunes a Viernes: 10:00 – 20:00<br>Sábados: 10:00 – 18:00</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="contenedor footer-grid">
+      <div class="footer-col">
+        <p class="footer-marca">🎮 Pixel<span>Quest</span></p>
+        <p>Tienda de videojuegos y tecnología para gamers. Proyecto académico.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Navegación</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="mailto:contacto@pixelquest.com">contacto@pixelquest.com</a></li>
+          <li><a href="tel:+525500000000">+52 55 0000 0000</a></li>
+          <li><a href="contact.html">Formulario de contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>&copy; 2026 PixelQuest. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

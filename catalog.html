@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo dinámico de PixelQuest: consolas, accesorios, juegos y más, generado con XML y XSLT.">
+  <title>PixelQuest | Catálogo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#x1F3AE;</text></svg>">
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== HEADER / NAVEGACIÓN ===== -->
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="nav-brand" href="index.html">🎮 Pixel<span>Quest</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+      <nav id="menu-principal" class="navbar" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main id="contenido">
+
+    <section class="seccion" aria-labelledby="titulo-catalogo">
+      <div class="contenedor">
+        <div class="pagina-titulo">
+          <h1 id="titulo-catalogo">Catálogo de productos</h1>
+          <p>
+            Este catálogo se genera dinámicamente: <code>datos.xml</code> se transforma
+            con la hoja de estilos <code>catalogo.xsl</code> mediante XSLT, sin
+            intervención manual en el HTML.
+          </p>
+        </div>
+
+        <!-- Aquí se inyecta el resultado de la transformación XSLT -->
+        <div id="catalogo" aria-live="polite"></div>
+
+        <noscript>
+          <p class="estado">
+            Para ver el catálogo dinámico necesitas activar JavaScript: el sitio carga
+            <code>xml/datos.xml</code> y lo transforma con <code>xml/catalogo.xsl</code>.
+          </p>
+        </noscript>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="contenedor footer-grid">
+      <div class="footer-col">
+        <p class="footer-marca">🎮 Pixel<span>Quest</span></p>
+        <p>Tienda de videojuegos y tecnología para gamers. Proyecto académico.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Navegación</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="mailto:contacto@pixelquest.com">contacto@pixelquest.com</a></li>
+          <li><a href="tel:+525500000000">+52 55 0000 0000</a></li>
+          <li><a href="contact.html">Formulario de contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>&copy; 2026 PixelQuest. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>

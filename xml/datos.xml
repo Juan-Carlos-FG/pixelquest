@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo>
+  <producto id="p1">
+    <nombre>Consola Nova X Pro</nombre>
+    <categoria>Consolas</categoria>
+    <descripcion>Consola de sobremesa con soporte 4K, disco de 1 TB y control inalámbrico incluido.</descripcion>
+    <precio>7999</precio>
+    <descuento>10</descuento>
+    <stock>12</stock>
+    <disponible>true</disponible>
+    <icono>&#x1F3AE;</icono>
+    <anio>2026</anio>
+  </producto>
+  <producto id="p2">
+    <nombre>Mando Pro RGB</nombre>
+    <categoria>Accesorios</categoria>
+    <descripcion>Control ergonómico con retroiluminación RGB, gatillos ajustables y conexión por Bluetooth.</descripcion>
+    <precio>1299</precio>
+    <descuento>0</descuento>
+    <stock>34</stock>
+    <disponible>true</disponible>
+    <icono>&#x1F579;&#xFE0F;</icono>
+    <anio>2025</anio>
+  </producto>
+  <producto id="p3">
+    <nombre>Teclado Mecánico 60%</nombre>
+    <categoria>Accesorios</categoria>
+    <descripcion>Teclado compacto con switches rojos, retroiluminación RGB por tecla y reposamuñecas magnético.</descripcion>
+    <precio>1850</precio>
+    <descuento>15</descuento>
+    <stock>21</stock>
+    <disponible>true</disponible>
+    <icono>&#x2328;&#xFE0F;</icono>
+    <anio>2025</anio>
+  </producto>
+  <producto id="p4">
+    <nombre>Auriculares Tormenta</nombre>
+    <categoria>Audio</categoria>
+    <descripcion>Auriculares gamer con sonido envolvente 7.1, micrófono removible y cancelación de ruido.</descripcion>
+    <precio>2399</precio>
+    <descuento>0</descuento>
+    <stock>8</stock>
+    <disponible>true</disponible>
+    <icono>&#x1F3A7;</icono>
+    <anio>2024</anio>
+  </producto>
+  <producto id="p5">
+    <nombre>Mouse Velocidad 16000</nombre>
+    <categoria>Accesorios</categoria>
+    <descripcion>Ratón de precisión con sensor de 16000 DPI, seis botones programables y cable paracord.</descripcion>
+    <precio>899</precio>
+    <descuento>5</descuento>
+    <stock>0</stock>
+    <disponible>false</disponible>
+    <icono>&#x1F5B1;&#xFE0F;</icono>
+    <anio>2024</anio>
+  </producto>
+  <producto id="p6">
+    <nombre>Pixel Quest: El Despertar</nombre>
+    <categoria>Juegos</categoria>
+    <descripcion>Edición física de la aventura de acción y plataformas ganadora del premio a mejor juego del año.</descripcion>
+    <precio>1299</precio>
+    <descuento>0</descuento>
+    <stock>45</stock>
+    <disponible>true</disponible>
+    <icono>&#x1F47E;</icono>
+    <anio>2026</anio>
+  </producto>
+  <producto id="p7">
+    <nombre>Silla Gamer Eclipse</nombre>
+    <categoria>Mobiliario</categoria>
+    <descripcion>Silla ergonómica con reposabrazos 4D, respaldo reclinable y soporte lumbar ajustable.</descripcion>
+    <precio>3999</precio>
+    <descuento>20</descuento>
+    <stock>6</stock>
+    <disponible>true</disponible>
+    <icono>&#x1FA91;</icono>
+    <anio>2023</anio>
+  </producto>
+  <producto id="p8">
+    <nombre>Tarjeta de Regalo $500</nombre>
+    <categoria>Digital</categoria>
+    <descripcion>Tarjeta digital canjeable por juegos, DLC y contenido en la tienda PixelQuest.</descripcion>
+    <precio>500</precio>
+    <descuento>0</descuento>
+    <stock>100</stock>
+    <disponible>true</disponible>
+    <icono>&#x1F381;</icono>
+    <anio>2025</anio>
+  </producto>
+</catalogo>

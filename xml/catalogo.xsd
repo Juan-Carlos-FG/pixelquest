@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <xs:element name="catalogo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="producto" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="nombre" type="xs:string"/>
+              <xs:element name="categoria" type="xs:string"/>
+              <xs:element name="descripcion" type="xs:string"/>
+              <xs:element name="precio" type="xs:decimal"/>
+              <xs:element name="descuento" type="xs:integer" minOccurs="0"/>
+              <xs:element name="stock" type="xs:integer"/>
+              <xs:element name="disponible" type="xs:boolean"/>
+              <xs:element name="icono" type="xs:string"/>
+              <xs:element name="anio" type="xs:gYear"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:ID" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

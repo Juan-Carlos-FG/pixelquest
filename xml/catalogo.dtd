@@ -1,0 +1,13 @@
+<!ELEMENT catalogo (producto*)>
+<!ELEMENT producto (nombre, categoria, descripcion, precio, descuento?, stock, disponible, icono, anio)>
+<!ATTLIST producto id ID #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT descuento (#PCDATA)>
+<!ELEMENT stock (#PCDATA)>
+<!ELEMENT disponible (#PCDATA)>
+<!ELEMENT icono (#PCDATA)>
+<!ELEMENT anio (#PCDATA)>
